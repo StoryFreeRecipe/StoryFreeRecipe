@@ -2,3 +2,6 @@
 .actions{display:flex;flex-wrap:wrap;gap:12px}.button.secondary{background:white;color:#292929;border:1px solid #777}.button:hover{opacity:.85}.small{font-size:.88rem;color:#595959}.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.comparison h3{margin:.6rem 0}.support-panel{margin:32px 0 12px;padding:24px;border-top:1px solid #ddd}.support-panel h2{margin-top:0}@media(max-width:550px){header,main,footer{padding:18px}.comparison{grid-template-columns:1fr}.hero{padding:24px 0}.actions .button{width:100%;text-align:center}}
 
 .real-comparison figure{margin:0;min-width:0;padding:14px}.real-comparison img{display:block;width:100%;height:auto;border:1px solid #ddd;border-radius:7px}.real-comparison figcaption{margin-top:10px}.real-comparison a{display:block}.real-comparison h3{font-size:1rem}@media(max-width:760px){.real-comparison{grid-template-columns:1fr}}
+
+.real-comparison {max-width:100%;} .real-comparison > figure {min-width:0;max-width:100%;overflow:hidden;} .real-comparison a {display:block;min-width:0;max-width:100%;} .real-comparison img {display:block;width:100%;max-width:100%;height:auto;object-fit:contain;}
+@media(max-width:760px){.real-comparison{grid-template-columns:1fr !important;}}
