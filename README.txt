@@ -1,1 +1,0 @@
-v0.3.4a: DPR-aware thumbnail decode width; decoded image cache 32 MiB / 100 entries. Original files and WebViews unchanged. Flutter device validation pending.
